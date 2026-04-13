@@ -1,0 +1,2 @@
+simulation_model,baseline_mean_cost,policy_mean_cost,baseline_p95,policy_p95,baseline_variance,policy_variance,cost_reduction_pct
+lightgbm,0.00041468359995633364,0.00033589493567611584,0.0,0.0,1.280537253478542e-05,9.708044933845015e-06,18.99970586936987

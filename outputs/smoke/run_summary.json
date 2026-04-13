@@ -1,0 +1,55 @@
+{
+  "config": {
+    "seed": 7,
+    "dataset": {
+      "data_path": null,
+      "book_depth": 5,
+      "sequence_length": 20,
+      "horizons": [
+        10,
+        20,
+        50
+      ],
+      "order_sizes": [
+        25.0,
+        50.0,
+        100.0
+      ],
+      "train_ratio": 0.7,
+      "val_ratio": 0.15,
+      "test_ratio": 0.15,
+      "target_reference_price": "midprice",
+      "n_events": 1200,
+      "synthetic": {
+        "start_price": 100.0,
+        "tick_size": 0.01,
+        "levels": 5,
+        "seed": 7
+      }
+    },
+    "features": {
+      "use_sequence": true,
+      "normalize_by_day": false
+    },
+    "model": {
+      "model_type": "lstm",
+      "hidden_dim": 64,
+      "num_layers": 2,
+      "dropout": 0.1,
+      "learning_rate": 0.001,
+      "batch_size": 64,
+      "epochs": 8,
+      "loss": "huber",
+      "early_stopping_patience": 3
+    },
+    "simulation": {
+      "policy_horizon_index": 0,
+      "split_threshold_quantile": 0.65,
+      "defer_threshold_quantile": 0.85,
+      "defer_step": 3
+    }
+  },
+  "n_samples": 1197,
+  "target_count": 18,
+  "feature_count": 23
+}

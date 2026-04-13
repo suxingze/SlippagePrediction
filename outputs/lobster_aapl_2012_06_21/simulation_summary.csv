@@ -1,0 +1,2 @@
+baseline_mean_cost,policy_mean_cost,baseline_p95,policy_p95,baseline_variance,policy_variance,cost_reduction_pct
+0.00041468359995633364,0.000423667995617888,0.0,0.0,1.280537253478542e-05,1.2994198585199857e-05,-2.1665664285977155

@@ -1,0 +1,59 @@
+{
+  "config": {
+    "seed": 7,
+    "dataset": {
+      "data_path": null,
+      "source_type": "lobster",
+      "file_format": "csv",
+      "lobster_message_path": "data/lobster/sample_message.csv",
+      "lobster_orderbook_path": "data/lobster/sample_orderbook.csv",
+      "lobster_price_scale": 10000.0,
+      "book_depth": 3,
+      "sequence_length": 10,
+      "horizons": [
+        2,
+        5,
+        10
+      ],
+      "order_sizes": [
+        50.0,
+        100.0
+      ],
+      "train_ratio": 0.7,
+      "val_ratio": 0.15,
+      "test_ratio": 0.15,
+      "target_reference_price": "midprice",
+      "n_events": 0,
+      "synthetic": {
+        "start_price": 100.0,
+        "tick_size": 0.01,
+        "levels": 5,
+        "seed": 7
+      }
+    },
+    "features": {
+      "use_sequence": true,
+      "normalize_by_day": false
+    },
+    "model": {
+      "model_type": "lstm",
+      "hidden_dim": 32,
+      "num_layers": 1,
+      "dropout": 0.0,
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epochs": 3,
+      "loss": "huber",
+      "early_stopping_patience": 2
+    },
+    "simulation": {
+      "policy_horizon_index": 0,
+      "split_threshold_quantile": 0.65,
+      "defer_threshold_quantile": 0.85,
+      "defer_step": 2
+    }
+  },
+  "n_samples": 20,
+  "target_count": 12,
+  "feature_count": 23
+}

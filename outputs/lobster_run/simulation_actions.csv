@@ -1,0 +1,4 @@
+predicted_impact,true_impact,baseline_cost,policy_cost,action,spread
+0.12799038,-0.01,0.0,0.0,split,0.01999999999999602
+0.12799034,-0.01,0.0,0.0,immediate,0.01999999999999602
+0.1279904,-0.01,0.0,0.0,immediate,0.01999999999999602
